@@ -7,16 +7,21 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-*node_modules
-venv
-dist
-dist-ssr
-*.local
+node_modules/
+venv/
+.venv/
+env/
+dist/
+dist-ssr/
+build/
 
-# Editor directories and files
+.env
+.env.local
+.env.*.local
+
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
 *.suo
 *.ntvs*
@@ -24,5 +29,10 @@ dist-ssr
 *.sln
 *.sw?
 
-# Cache
-*__pycache__
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+*.local
+.cache/
