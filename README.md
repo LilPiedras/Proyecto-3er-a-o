@@ -33,8 +33,8 @@ docker compose up --build
 
 ### Ayudas
 ```bash
-# Levantar en segundo plano
-docker compose up -d --build
+# Levantar
+docker compose up
 
 # Detener
 docker compose down
